@@ -1,0 +1,8 @@
+# Compiled outputs
+voting
+voting.exe
+*.o
+
+# OS files
+.DS_Store
+Thumbs.db
